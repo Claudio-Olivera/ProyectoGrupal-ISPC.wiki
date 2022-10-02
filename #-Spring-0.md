@@ -4,9 +4,9 @@
 
 * Entre el martes 20 de Septiembre y el 1 de Octubre los integrantes, hicimos aportes en un documento word compartido, en el cual agregamos historias de usuario, esto se hizo de esta manera para favorecer la participacion de aquellas personas que tal vez no comprendian del todo la organización/uso de estas herramientas en github, tambien se ofreció asistencia a quienes asi lo quisieran, para que luego de compartir sus historias de usuario en el documento word, puedan hacer esa subida en github también. 
 
-* El dia Sabado 1 de Octubre se comunico al grupo por medio del grupo de whatsapp (en el cual estamos unicamente los integrantes de este proyecto), la confección de un posible mapa del sitio, para ser evaluado entre todos.
+* El dia Sabado 1 de Octubre se comunicó al grupo por medio del grupo de whatsapp (en el cual estamos únicamente los integrantes de este proyecto), un mapa del sitio, para ser evaluado entre todos y decidir si será sometido a modificaciones o no.
 
-* El dia Domingo 2 de Octubre se comunico al grupo por medio del grupo de whatsapp los avances realizados en el documento IEEE830 y se solicitó la participación de los integrantes en la corrección y/o completitud del documento.
+* El dia Domingo 2 de Octubre se comunicó al grupo por medio del grupo de whatsapp los avances realizados en el documento IEEE830 y se solicitó la participación de los integrantes en la corrección y/o completitud del documento.
 
 ### Problemas detectados en el transcurso del Spring:
 
