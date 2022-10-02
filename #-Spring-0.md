@@ -7,6 +7,7 @@
 * El dia Sabado 1 de Octubre se comunicó al grupo por medio del grupo de whatsapp (en el cual estamos únicamente los integrantes de este proyecto), un mapa del sitio, para ser evaluado entre todos y decidir si será sometido a modificaciones o no.
 
 * El dia Domingo 2 de Octubre se comunicó al grupo por medio del grupo de whatsapp los avances realizados en el documento IEEE830 y se solicitó la participación de los integrantes en la corrección y/o completitud del documento.
+Además se hizo la subida del mapa del sitio al repositorio del proyecto en la rama development (tomé esta decisión para que sea fácilmente accesible desde Visual Studio Code en el momento que tenga que ser consultado).
 
 ### Problemas detectados en el transcurso del Spring:
 
