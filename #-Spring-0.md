@@ -2,7 +2,7 @@
 
 * El dia Martes 20 de Septiembre a las 21 pm se llevó a cabo una reunion, en la cual decidimos entre TODOS los participantes realizar la confección de las issues, y el documento ieee830, esto con el fin de ser inclusivos y promover la participación de todos los integrantes independientemente de su nivel de conocimiento, también al final de la misma, se hizo una charla donde se les mostro a los participantes que lo desearan extensiones y configuraciones utiles para Visual Studio Code.
 
-*Entre el martes 20 de Septiembre y el 1 de Octubre los integrantes, hicimos aportes en un documento word compartido, en el cual agregamos historias de usuario, esto se hizo de esta manera para favorecer la participacion de aquellas personas que tal vez no comprendian del todo la organización/uso de estas herramientas en github, tambien se ofreció asistencia a quienes asi lo quisieran, para que luego de compartir sus historias de usuario en el documento word, puedan hacer esa subida en github también. 
+* Entre el martes 20 de Septiembre y el 1 de Octubre los integrantes, hicimos aportes en un documento word compartido, en el cual agregamos historias de usuario, esto se hizo de esta manera para favorecer la participacion de aquellas personas que tal vez no comprendian del todo la organización/uso de estas herramientas en github, tambien se ofreció asistencia a quienes asi lo quisieran, para que luego de compartir sus historias de usuario en el documento word, puedan hacer esa subida en github también. 
 
 * El dia Sabado 1 de Octubre se comunico al grupo por medio del grupo de whatsapp (en el cual estamos unicamente los integrantes de este proyecto), la confección de un posible mapa del sitio, para ser evaluado entre todos.
 
