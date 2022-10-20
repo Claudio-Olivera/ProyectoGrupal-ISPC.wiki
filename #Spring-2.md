@@ -6,5 +6,7 @@ Se discutió sobre el mismo y como se llevará a cabo, así como tambien la impl
 
 También se dejó fijo el dia y horario de reuniones en el canal de voz de Discord que tendran lugar todos los Miércoles a las 21 hs, donde compartiremos nuestros avances en conocimientos o avances del proyecto.
 
+Se compartió en el grupo de whatsapp, un video de introduccion en Django (link: [Curso de Django para Principiantes](https://www.youtube.com/watch?v=T1intZyhXDU&t=2s)) esto, para poder empezar a practicar y ver de que se trata este framework.
+
 
  
