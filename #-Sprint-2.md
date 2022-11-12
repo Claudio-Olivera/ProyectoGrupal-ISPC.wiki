@@ -11,7 +11,7 @@ También se dejó fijo el dia y horario de reuniones en el canal de voz de Disco
 
 Se compartió en el grupo de whatsapp, un video de introduccion en Django (link: [Curso de Django para Principiantes](https://www.youtube.com/watch?v=T1intZyhXDU&t=2s)) esto, para poder empezar a practicar y ver de que se trata este framework.
 
-### Dia Miércoles 29 de Octubre a las 21 pm
+### Dia Sábado 29 de Octubre a las 21 pm
 Se realizó una nueva reunión en la que se discutió si seguir el desarrollo en Django o bien ajustar el proyecto únicamente a lo solicitado. Esto surgió debido a dos principales motivos: 
 
 1. La falta de conocimiento del framework de la mayoria de los integrantes.
