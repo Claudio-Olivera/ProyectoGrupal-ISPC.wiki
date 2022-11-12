@@ -20,4 +20,6 @@ Se realizó una nueva reunión en la que se discutió si seguir el desarrollo en
 Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo backend en python como fue solicitado. 
 
 
+
+
  
