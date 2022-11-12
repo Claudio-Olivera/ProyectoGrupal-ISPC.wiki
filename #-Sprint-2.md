@@ -20,6 +20,8 @@ Se realizó una nueva reunión en la que se discutió si seguir el desarrollo en
 Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo backend en python como fue solicitado. 
 
 ### Problemas detectados en el transcurso del sprint:
+* Indecisión en cuanto las tencnologías a implementar para el desarrollo, para solventar este problema se realizo una reunión donde se discutio al respecto y quienes participaron tuvieron voz y voto (cabe destacar que no se llevó a cabo una votación al respecto ya que todos estuvieron de acuerdo con los motivos presentados para cambiar de tecnología).
+* Falta de participación de varios integrantes. El problema que se arrasta desde el minuto uno en el que fue creado el grupo, continua, se da por echo que quienes jamás participaron, posiblemente hayan abandonado. Aqui cabe decir que no se excluyo del grupo a nadie y la comunicación y el trato siempre fue lo más formal, informativo, asertivo e inclusivo posible. Siempre se contesto a cualquier duda y se pidieron opiniones de todo lo desarrollado. Hay que mencionar también que hay participantes que si aportaron al trabajo y/o participaron de reuniones programadas.
 
 
 
