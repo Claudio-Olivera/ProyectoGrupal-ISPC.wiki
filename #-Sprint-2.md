@@ -5,7 +5,7 @@ Se llevó a cabo una reunión, en la que decidimos finalmente la funcionalidad q
 
 ![Nuevo1](https://user-images.githubusercontent.com/96873549/196835299-ca4f9170-93f8-471e-8ed3-64a352fdb14a.png)
 
-Se discutió sobre el mismo y como se llevará a cabo, así como tambien la implementación del framework Django para este spring, también se acordó (debido a los tiempos necesarios teniendo en cuenta las próximas evaluaciones), empezar a ver contenido y practicar sobre el mismo.
+Se discutió sobre el mismo y como se llevará a cabo, así como tambien la implementación del framework Django para este sprint, también se acordó (debido a los tiempos necesarios teniendo en cuenta las próximas evaluaciones), empezar a ver contenido y practicar sobre el mismo.
 
 También se dejó fijo el dia y horario de reuniones en el canal de voz de Discord que tendran lugar todos los Miércoles a las 21 hs, donde compartiremos nuestros avances en conocimientos o avances del proyecto.
 
