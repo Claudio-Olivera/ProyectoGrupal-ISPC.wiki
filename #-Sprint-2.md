@@ -20,7 +20,13 @@ Se realizó una nueva reunión en la que se discutió si seguir el desarrollo en
 1. La falta de conocimiento del framework de la mayoria de los integrantes y por ende posible falta de participación.
 2. La falta de seguridad de que sería evaluado como correcto o que cumpliera con lo solicitado.
 
-Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo backend en python como fue solicitado. 
+Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo backend en python como fue solicitado.
+
+### Dia Lunes 7 de Noviembre
+Se hizo la subida del front de la app a Netlify y Github Pages.
+links:
+[netlify cuidapets](https://cuidapets.netlify.app/)
+[Github Pages](https://claudio-olivera.github.io/ProyectoGrupal-ISPC/)
 
 ### Problemas detectados en el transcurso del sprint:
 * Indecisión en cuanto las tencnologías a implementar para el desarrollo (seguir o no el desarrollo con django), para solventar este problema se realizo una reunión donde se discutio al respecto y quienes participaron tuvieron voz y voto (cabe destacar que no se llevó a cabo una votación al respecto ya que todos estuvieron de acuerdo con los motivos presentados para cambiar de tecnología).
