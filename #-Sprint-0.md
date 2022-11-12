@@ -9,7 +9,7 @@
 * El dia Domingo 2 de Octubre se comunicó al grupo por medio del grupo de whatsapp los avances realizados en el documento IEEE830 y se solicitó la participación de los integrantes en la corrección y/o completitud del documento.
 Además se hizo la subida del mapa del sitio al repositorio del proyecto en la rama development (tomé esta decisión para que sea fácilmente accesible desde Visual Studio Code en el momento que tenga que ser consultado).
 
-### Problemas detectados en el transcurso del Spring:
+### Problemas detectados en el transcurso del Sprint:
 * Falta de participacion y/o comunicación de la mayoria de los integrantes, tanto en la realización como en la organización del mismo.Para solventar el problema se buscó comunicar más aún sobre cualquier cambio y/o aporte al proyecto y solicitar la participación. Se ofreció ayuda a quienes estuvieran menos actualizados en cuanto al trabajo a realizar.
 
  
