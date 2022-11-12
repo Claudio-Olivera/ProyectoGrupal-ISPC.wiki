@@ -1,5 +1,8 @@
 ### Fecha Inicio = 17/10/2022 -  Fecha de Fin = 14/11/2022
 
+### Dia Martes 18 de Octubre
+Se agregó al profesor tutor Mariano Ledezma a cargo del grupo, a el whatsapp del mismo. Lo cual por supuesto ayudó a resolver dudas y benefició la comunicación. Quiero mencionar además que el profesor, siempre respondió a todas nuestras consultas y a la brevedad tanto en foro del grupo en el ISPC como en el whatsapp del grupo. 
+
 ### Dia Miércoles 19 de Octubre a las 21 pm
 Se llevó a cabo una reunión, en la que decidimos finalmente la funcionalidad que tendrá la web,en la misma se enseñó el siguiente gráfico (esto con el fin de que todos los integrantes presentes en la reunión tuvieramos la misma vision sobre la app):
 
