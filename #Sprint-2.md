@@ -1,6 +1,7 @@
 ### Fecha Inicio = 17/10/2022 -  Fecha de Fin = 14/11/2022
 
-El dia Miércoles 19 de Octubre a las 21 pm se llevó a cabo una reunión, en la que decidimos finalmente la funcionalidad que tendrá la web,en la misma se enseñó el siguiente gráfico (esto con el fin de que todos los integrantes presentes en la reunión tuvieramos la misma vision sobre la app):
+### Dia Miércoles 19 de Octubre a las 21 pm
+Se llevó a cabo una reunión, en la que decidimos finalmente la funcionalidad que tendrá la web,en la misma se enseñó el siguiente gráfico (esto con el fin de que todos los integrantes presentes en la reunión tuvieramos la misma vision sobre la app):
 
 ![Nuevo1](https://user-images.githubusercontent.com/96873549/196835299-ca4f9170-93f8-471e-8ed3-64a352fdb14a.png)
 
@@ -9,6 +10,14 @@ Se discutió sobre el mismo y como se llevará a cabo, así como tambien la impl
 También se dejó fijo el dia y horario de reuniones en el canal de voz de Discord que tendran lugar todos los Miércoles a las 21 hs, donde compartiremos nuestros avances en conocimientos o avances del proyecto.
 
 Se compartió en el grupo de whatsapp, un video de introduccion en Django (link: [Curso de Django para Principiantes](https://www.youtube.com/watch?v=T1intZyhXDU&t=2s)) esto, para poder empezar a practicar y ver de que se trata este framework.
+
+### Dia Miércoles 29 de Octubre a las 21 pm
+Se realizó una nueva reunión en la que se discutió si seguir el desarrollo en Django o bien ajustar el proyecto únicamente a lo solicitado. Esto surgió debido a dos principales motivos: 
+
+1. La falta de conocimiento del framework de la mayoria de los integrantes.
+2. La falta de seguridad de que sería evaluado como correcto o que cumpliera con lo solicitado.
+
+Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo backend en python como fue solicitado. 
 
 
  
