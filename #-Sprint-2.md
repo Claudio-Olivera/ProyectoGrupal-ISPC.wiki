@@ -36,7 +36,7 @@ links:
 
 * Exceso de trabajo para el tiempo previsto de entrega (hay que tener en cuenta además que no es la única materia ni el único trabajo), principalmente por falta de integrantes para hacer aportes. Se resolvió el problema invirtiendo más tiempo de trabajo de parte de quienes hicieron aportes y simplificando la construcción del backend de la app a lo mínimo solicitado.
 
-* Falta de participación de varios integrantes. El problema que se arrastra desde el minuto uno en el que fue creado el grupo, continúa, se da por echo que quienes jamás participaron, posiblemente hayan abandonado. Aquí cabe decir que no se excluyó del grupo a nadie y la comunicación y el trato siempre fue lo más formal, informativo, asertivo e inclusivo posible. Siempre se contesto a cualquier duda y se pidieron opiniones de todo lo desarrollado. Hay que mencionar también que hay participantes que si aportaron al trabajo y/o participaron de reuniones programadas.
+* Falta de participación de varios integrantes. El problema que se arrastra desde el minuto uno en el que fue creado el grupo, continúa, se da por hecho que quienes jamás participaron, posiblemente hayan abandonado. Aquí cabe decir que no se excluyó del grupo a nadie y la comunicación y el trato siempre fue lo más formal, informativo, asertivo e inclusivo posible. Siempre se contesto a cualquier duda y se pidieron opiniones de todo lo desarrollado. Hay que mencionar también que hay participantes que si aportaron al trabajo y/o participaron de reuniones programadas.
 
 
 
