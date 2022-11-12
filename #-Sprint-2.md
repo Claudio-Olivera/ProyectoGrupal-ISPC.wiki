@@ -24,8 +24,11 @@ Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo 
 
 ### Dia Lunes 7 de Noviembre
 Se hizo la subida del front de la app a Netlify y Github Pages.
+
 links:
+
 [netlify cuidapets](https://cuidapets.netlify.app/)
+
 [Github Pages](https://claudio-olivera.github.io/ProyectoGrupal-ISPC/)
 
 ### Problemas detectados en el transcurso del sprint:
