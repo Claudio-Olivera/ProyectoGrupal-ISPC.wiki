@@ -1,3 +1,5 @@
+### Fecha Inicio = 17/10/2022 -  Fecha de Fin = 14/11/2022
+
 El dia Miércoles 19 de Octubre a las 21 pm se llevó a cabo una reunión, en la que decidimos finalmente la funcionalidad que tendrá la web,en la misma se enseñó el siguiente gráfico (esto con el fin de que todos los integrantes presentes en la reunión tuvieramos la misma vision sobre la app):
 
 ![Nuevo1](https://user-images.githubusercontent.com/96873549/196835299-ca4f9170-93f8-471e-8ed3-64a352fdb14a.png)
