@@ -14,14 +14,17 @@ Se compartió en el grupo de whatsapp, un video de introduccion en Django (link:
 ### Dia Sábado 29 de Octubre a las 21 pm
 Se realizó una nueva reunión en la que se discutió si seguir el desarrollo en Django o bien ajustar el proyecto únicamente a lo solicitado. Esto surgió debido a dos principales motivos: 
 
-1. La falta de conocimiento del framework de la mayoria de los integrantes.
+1. La falta de conocimiento del framework de la mayoria de los integrantes y por ende posible falta de participación.
 2. La falta de seguridad de que sería evaluado como correcto o que cumpliera con lo solicitado.
 
 Se resolvió dejar de lado el desarrollo en Django y comenzar a crear el codigo backend en python como fue solicitado. 
 
 ### Problemas detectados en el transcurso del sprint:
-* Indecisión en cuanto las tencnologías a implementar para el desarrollo, para solventar este problema se realizo una reunión donde se discutio al respecto y quienes participaron tuvieron voz y voto (cabe destacar que no se llevó a cabo una votación al respecto ya que todos estuvieron de acuerdo con los motivos presentados para cambiar de tecnología).
-* Falta de participación de varios integrantes. El problema que se arrasta desde el minuto uno en el que fue creado el grupo, continua, se da por echo que quienes jamás participaron, posiblemente hayan abandonado. Aqui cabe decir que no se excluyo del grupo a nadie y la comunicación y el trato siempre fue lo más formal, informativo, asertivo e inclusivo posible. Siempre se contesto a cualquier duda y se pidieron opiniones de todo lo desarrollado. Hay que mencionar también que hay participantes que si aportaron al trabajo y/o participaron de reuniones programadas.
+* Indecisión en cuanto las tencnologías a implementar para el desarrollo (seguir o no el desarrollo con django), para solventar este problema se realizo una reunión donde se discutio al respecto y quienes participaron tuvieron voz y voto (cabe destacar que no se llevó a cabo una votación al respecto ya que todos estuvieron de acuerdo con los motivos presentados para cambiar de tecnología).
+
+* Exceso de trabajo para el tiempo previsto de entrega (hay que tener en cuenta además que no es la única materia ni el único trabajo), por falta de integrantes para hacer aportes. Se resolvió el problema invirtiendo más tiempo de trabajo de parte de quienes hicieron aportes y simplificando la construcción del backend de la app a lo mínimo solicitado.
+
+* Falta de participación de varios integrantes. El problema que se arrastra desde el minuto uno en el que fue creado el grupo, continúa, se da por echo que quienes jamás participaron, posiblemente hayan abandonado. Aquí cabe decir que no se excluyó del grupo a nadie y la comunicación y el trato siempre fue lo más formal, informativo, asertivo e inclusivo posible. Siempre se contesto a cualquier duda y se pidieron opiniones de todo lo desarrollado. Hay que mencionar también que hay participantes que si aportaron al trabajo y/o participaron de reuniones programadas.
 
 
 
